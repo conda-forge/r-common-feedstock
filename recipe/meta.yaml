@@ -3,7 +3,7 @@
 
 package:
   name: r-common
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5ad5c66749f8901785380f83286e63c10a09a3cb0a193fffe82bae0802b1367f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
